@@ -1,4 +1,4 @@
-# 🔢 Advanced Number Analyzer Calculator
+# 🔢  Number Analyzer Calculator
 
 A Python-based calculator designed to facilitate various numerical analyses. Built to assist students and professionals alike, this tool simplifies exploring integer properties, algebraic patterns, and prime number distributions.
 
