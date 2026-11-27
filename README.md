@@ -1,12 +1,15 @@
-# Python
-#Python program-Numerical operations
+# 🔢 Advanced Number Analyzer Calculator
 
-A Python-based calculator designed to facilitate various numerical analyses. The Advanced Number Analyzer Calculator is intended to assist students and professionals alike in exploring properties of integers.
+A Python-based calculator designed to facilitate various numerical analyses. Built to assist students and professionals alike, this tool simplifies exploring integer properties, algebraic patterns, and prime number distributions.
 
+---
 
-The calculator offers several key functionalities:
- 	-It determines whether a given number is prime or composite.
- 	It identifies all prime numbers within a specified range.
- 	It performs prime factorization of input numbers, expressing them as products of their prime factors.
- 	It recognizes perfect squares and perfect cubes, aiding in the simplification of algebraic expressions and understanding of number patterns.
- 	Additionally, the calculator maintains a history of calculations, allowing users to review and revisit previous analyses.
+## ✨ Key Features
+
+* **Prime & Composite Detection:** Instantly determines whether a given integer is prime, composite, or neither (0 and 1).
+* **Prime Range Finder:** Identifies and lists all prime numbers within a user-specified start and end range.
+* **Prime Factorization:** Breaks down any composite number into its fundamental building blocks, expressing it as a product of its prime factors.
+* **Perfect Squares & Cubes Recognition:** Detects whether an input integer is a perfect square, a perfect cube
+* **Calculation History:** Automatically logs performed analyses during a session, allowing users to review and revisit previous results anytime.
+
+---
